@@ -1,0 +1,23 @@
+# Executaveis
+*.exe
+tetris
+
+# Objetos de compilacao
+*.o
+*.obj
+
+# Pontuacoes salvas (geradas em tempo de execucao)
+tetris_scores.txt
+~/.tetris_scores.txt
+
+# IDEs
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Binarios SDL2 (nao versionar dlls de terceiros)
+*.dll
+
+# macOS
+.DS_Store
